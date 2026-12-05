@@ -18,6 +18,7 @@ sudo pacman -S --needed --noconfirm \
   hyprpicker \
   hyprpolkitagent \
   hyprshutdown \
+  hyprsunset \
   mesa-utils \
   seatd \
   xdg-desktop-portal-hyprland \
