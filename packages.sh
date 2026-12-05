@@ -100,6 +100,11 @@ sudo pacman -S --needed -noconfirm \
   qt5ct \
   qt6ct
 
+# status bar
+sudo pacman -S --needed -noconfirm \
+  cava \
+  waybar
+
 # neovim
 sudo pacamn -S --needed -noconfirm \
   gcc \
