@@ -210,6 +210,7 @@ command -v yay >/dev/null || { echo "error: yay installation failed" >&2; exit 1
 
 yay -S --needed --noconfirm \
   adobe-base-14-fonts \
+  cnijfilter2 \
   cryptomator-bin \
   cryptomator-cli \
   spotify \
